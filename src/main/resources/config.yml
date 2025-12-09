@@ -1,0 +1,34 @@
+# HadesBans Configuration
+
+database:
+  type: "sqlite" # (sqlite, mysql, mongodb)
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "hadesbans"
+    username: "root"
+    password: ""
+  mongodb:
+    uri: "mongodb://localhost:27017"
+    database: "hadesbans"
+
+messages:
+  ban: "&cYou have been banned from this server by {punisher} for: {reason}"
+  tempban: "&cYou have been temporarily banned from this server for {time} by {punisher}. Reason: {reason}"
+  kick: "&cYou have been kicked from this server by {punisher} for: {reason}"
+  mute: "&cYou have been muted by {punisher} for: {reason}"
+  unban: "&aYou have been unbanned."
+  unmute: "&aYou have been unmuted."
+
+history:
+  menu:
+    title: "&aPunishment History for {player}"
+    size: 27
+    item:
+      material: "PAPER"
+      name: "&e{type} #{id}"
+      lore:
+        - "&7Punisher: &f{punisher}"
+        - "&7Reason: &f{reason}"
+        - "&7Duration: &f{duration}"
+        - "&7Date: &f{date}"

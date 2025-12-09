@@ -1,0 +1,41 @@
+name: HadesBans
+version: '1.0.0'
+main: com.hadesdc.hadesBans.HadesBans
+api-version: '1.21'
+commands:
+  ban:
+    description: "Bans a player from the server."
+    usage: "/ban <player> [reason]"
+    permission: "hadesbans.ban"
+  tempban:
+    description: "Temporarily bans a player from the server."
+    usage: "/tempban <player> <time> [reason]"
+    permission: "hadesbans.tempban"
+  mute:
+    description: "Mutes a player."
+    usage: "/mute <player> [reason]"
+    permission: "hadesbans.mute"
+  tempmute:
+    description: "Temporarily mutes a player."
+    usage: "/tempmute <player> <time> [reason]"
+    permission: "hadesbans.tempmute"
+  ipban:
+    description: "IP bans a player from the server."
+    usage: "/ipban <player> [reason]"
+    permission: "hadesbans.ipban"
+  kick:
+    description: "Kicks a player from the server."
+    usage: "/kick <player> [reason]"
+    permission: "hadesbans.kick"
+  history:
+    description: "Views a player's punishment history."
+    usage: "/history <player>"
+    permission: "hadesbans.history"
+  unban:
+    description: "Unbans a player."
+    usage: "/unban <player>"
+    permission: "hadesbans.unban"
+  unmute:
+    description: "Unmutes a player."
+    usage: "/unmute <player>"
+    permission: "hadesbans.unmute"
